@@ -1,4 +1,4 @@
-# MLOps Assignment 02
+# ML-Model-Containerization-Deploymnet
 
 A complete MLOps project demonstrating version control (Git + DVC), CI/CD (GitHub Actions), containerization (Docker), workflow orchestration (Airflow), API development (FastAPI), and cloud deployment (AWS EC2 + S3).
 
